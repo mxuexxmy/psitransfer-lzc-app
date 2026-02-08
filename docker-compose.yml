@@ -1,0 +1,10 @@
+services:
+  psitransfer:
+    image: psitrax/psitransfer
+    container_name: psitransfer
+    environment:
+      - PSITRANSFER_ADMIN_PASS=admin123
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/data

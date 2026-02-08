@@ -1,0 +1,24 @@
+lzc-sdk-version: "0.1"
+name: PsiTransfer
+package: xyz.mxue.psitransfer
+version: 0.0.1
+description: 简单的开源自托管文件共享解决方案。
+homepage: https://github.com/psi-4ward/psitransfer
+author: psi-4ward
+application:
+  subdomain: psitransfer
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://psitransfer.xyz.mxue.psitransfer.lzcapp:3000/
+    - /=http://psitransfer.xyz.mxue.psitransfer.lzcapp:3000/
+services:
+  psitransfer:
+    image: psitrax/psitransfer
+    environment:
+      - PSITRANSFER_ADMIN_PASS=admin123
+    binds:
+      - /lzcapp/var/data:/data

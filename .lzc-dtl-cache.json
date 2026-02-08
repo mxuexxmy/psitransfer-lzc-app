@@ -1,0 +1,28 @@
+{
+  "name": "PsiTransfer",
+  "package": "xyz.mxue.psitransfer",
+  "description": "简单的开源自托管文件共享解决方案。",
+  "homepage": "https://github.com/psi-4ward/psitransfer",
+  "author": "psi-4ward",
+  "app_features": [],
+  "subdomain": "psitransfer",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "psitransfer_3000_3000": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_psitrax_psitransfer": {
+    "originalImage": "psitrax/psitransfer",
+    "pushTarget": "none"
+  },
+  "psitransfer_volume_/data_action": "emptyDir",
+  "psitransfer_volume_/data_location": "app_data"
+}
